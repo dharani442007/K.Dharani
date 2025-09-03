@@ -1,0 +1,289 @@
+/* Reset and Base Styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  line-height: 1.6;
+
+  color: #333;
+
+  background: #f9f9f9;
+
+}
+
+a {
+
+  text-decoration: none;
+
+  color: #333;
+
+}
+
+/* Navigation */
+
+header {
+
+  background: #fff;
+
+  padding: 20px 0;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+nav {
+
+  width: 90%;
+
+  margin: auto;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  color: #3498db;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+.nav-links a:hover {
+
+  color: #3498db;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  height: 90vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(to right, #3498db, #8e44ad);
+
+  color: #fff;
+
+  text-align: center;
+
+  padding: 0 20px;
+
+}
+
+.hero span {
+
+  color: #f1c40f;
+
+}
+
+.btn {
+
+  margin-top: 20px;
+
+  padding: 10px 25px;
+
+  background: #f1c40f;
+
+  color: #333;
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #d4ac0d;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 60px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  font-size: 28px;
+
+  color: #333;
+
+  margin-bottom: 20px;
+
+  text-align: center;
+
+}
+
+/* Skills */
+
+.skills .skill {
+
+  margin-bottom: 20px;
+
+}
+
+.skill-bar {
+
+  background: #e0e0e0;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  height: 20px;
+
+}
+
+.progress {
+
+  height: 100%;
+
+  width: 0;
+
+  transition: width 1.5s ease;
+
+}
+
+.progress.html { background: #e44d26; width: 90%; }
+
+.progress.css { background: #264de4; width: 85%; }
+
+.progress.js { background: #f0db4f; width: 80%; }
+
+/* Projects */
+
+.projects {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+}
+
+.project {
+
+  background: #fff;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+}
+
+.project h3 {
+
+  color: #3498db;
+
+}
+
+/* Contact */
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+}
+
+input, textarea {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  padding: 10px;
+
+  background: #3498db;
+
+  color: #fff;
+
+  border: none;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #2980b9;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #ddd;
+
+  font-size: 14px;
+
+}
